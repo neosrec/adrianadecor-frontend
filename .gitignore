@@ -1,0 +1,12 @@
+logs
+*.log
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+android/app/build
+ios/App/Pods
